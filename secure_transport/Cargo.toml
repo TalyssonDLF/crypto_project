@@ -1,0 +1,17 @@
+[package]
+name = "secure_transport"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rsa = { version = "0.9", features = ["sha2"] }
+aes-gcm = "0.10"
+sha2 = "0.10"
+rand = "0.8"
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+hex = "0.4"
+ed25519-dalek = { version = "2", features = ["rand_core"] }
+hmac = "0.12"

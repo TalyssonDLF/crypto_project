@@ -1,0 +1,10 @@
+# Rust
+target/
+Cargo.lock
+
+# Arquivos gerados pelos módulos
+hospital.db
+contrato.pdf
+envelope.json
+pacote_assinado.json
+documento_recuperado.pdf
