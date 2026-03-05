@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "db_encryption",
+    "secure_transport",
+]
+resolver = "2"  
